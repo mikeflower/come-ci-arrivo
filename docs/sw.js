@@ -1,5 +1,5 @@
 /* Service worker di "Come ci arrivo": tiene nel telefono pagina e orari per usarli senza rete. */
-const VERSION = '7c2bf1ea2292';
+const VERSION = 'd62c28dbf575';
 const CACHE = 'cca-' + VERSION;
 const FILES = ["./", "index.html", "rete.json", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "jsQR.js"];
 
